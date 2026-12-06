@@ -1,0 +1,91 @@
+#!/bin/bash
+#SBATCH --job-name=matMulMPI
+#SBATCH --time=02:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks=8
+#SBATCH --mem=2G
+#SBATCH --partition=batch
+#SBATCH --output=matMulMPI_%j.out
+#SBATCH --error=matMulMPI_%j.err
+
+cd $SLURM_SUBMIT_DIR
+
+echo "============================================"
+echo "  MPI Matrix Multiplication Benchmark"
+echo "  Job ID   : $SLURM_JOB_ID"
+echo "  Node     : $(hostname)"
+echo "  Start    : $(date)"
+echo "============================================"
+
+echo ""
+echo "=== Компиляция ==="
+g++ -std=c++11 -O2 -o generate_input GenerateInput.cpp
+mpicxx -std=c++11 -O2 -o matrix_mult_mpi MatrixMult_MPI.cpp
+
+SIZES="200 400 800 1200 1600 2000"
+PROCS_LIST="1 2 4 8"
+
+echo ""
+echo "=== Начало экспериментов ==="
+printf "%-8s %-8s %-18s %-12s\n" "N" "Procs" "Time(sec)" "Speedup"
+echo "------------------------------------------------------------------"
+
+declare -A SEQ_TIMES
+idx=0
+for N in $SIZES; do
+    idx=$((idx + 1))
+    echo ""
+    echo "--- N = $N: генерация входных данных ---"
+    ./generate_input $N
+
+    for P in $PROCS_LIST; do
+        echo "Запуск: N=$N, P=$P"
+        
+        # Используем srun вместо mpirun
+        srun -n $P ./matrix_mult_mpi 2>&1
+        
+        EXIT_CODE=$?
+        echo "Exit code: $EXIT_CODE"
+        
+        if [ $EXIT_CODE -ne 0 ]; then
+            echo "ОШИБКА: программа завершилась с кодом $EXIT_CODE"
+            TIME="ERROR"
+            SPEEDUP="N/A"
+        else
+            TIME=$(grep "^Time:" Output.txt | awk '{print $2}')
+            
+            if [ "$P" -eq 1 ]; then
+                SEQ_TIMES[$idx]=$TIME
+                SPEEDUP="1.000000"
+            else
+                SEQ=${SEQ_TIMES[$idx]}
+                if [ -n "$SEQ" ] && [ "$SEQ" != "0" ]; then
+                    SPEEDUP=$(awk "BEGIN {printf \"%.6f\", $SEQ / $TIME}")
+                else
+                    SPEEDUP="N/A"
+                fi
+            fi
+        fi
+
+        printf "%-8d %-8d %-18s %-12s\n" $N $P "$TIME" "$SPEEDUP"
+        
+        if [ $EXIT_CODE -eq 0 ]; then
+            cp Output.txt Output_N${N}_P${P}.txt
+        fi
+    done
+done
+
+echo ""
+echo "=== Верификация (N=2000, P=8) ==="
+if [ -f Output_N2000_P8.txt ]; then
+    cp Output_N2000_P8.txt Output.txt
+    python3 Verify.py
+else
+    echo "Файл Output_N2000_P8.txt не найден, верификация невозможна"
+fi
+
+echo ""
+echo "============================================"
+echo "  Все эксперименты завершены."
+echo "  End: $(date)"
+echo "============================================"

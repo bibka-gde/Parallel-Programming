@@ -1,0 +1,490 @@
+============================================
+  MPI Matrix Multiplication Benchmark
+  Job ID   : 357113
+  Node     : n246.ssc
+  Start    : Thu Dec  3 11:36:33 +04 2026
+============================================
+
+=== Компиляция ===
+
+=== Начало экспериментов ===
+N        Procs    Time(sec)          Speedup     
+------------------------------------------------------------------
+
+--- N = 200: генерация входных данных ---
+[GenerateInput] Создан Input.txt для N=200
+Запуск: N=200, P=1
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 200 x 200
+  Processes     : 1
+  Elapsed time  : 0.008509 sec
+  Memory (A+B+C): 0.915527 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   200 rows  (rows     0..  199)
+
+Exit code: 0
+200      1        0.00850915908813477 1.000000    
+Запуск: N=200, P=2
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 200 x 200
+  Processes     : 2
+  Elapsed time  : 0.004340 sec
+  Memory (A+B+C): 0.915527 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   100 rows  (rows     0..   99)
+    rank  1 :   100 rows  (rows   100..  199)
+
+Exit code: 0
+200      2        0.00433993339538574 1.960666    
+Запуск: N=200, P=4
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 200 x 200
+  Processes     : 4
+  Elapsed time  : 0.002177 sec
+  Memory (A+B+C): 0.915527 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :    50 rows  (rows     0..   49)
+    rank  1 :    50 rows  (rows    50..   99)
+    rank  2 :    50 rows  (rows   100..  149)
+    rank  3 :    50 rows  (rows   150..  199)
+
+Exit code: 0
+200      4        0.00217700004577637 3.908663    
+Запуск: N=200, P=8
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 200 x 200
+  Processes     : 8
+  Elapsed time  : 0.001107 sec
+  Memory (A+B+C): 0.915527 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :    25 rows  (rows     0..   24)
+    rank  1 :    25 rows  (rows    25..   49)
+    rank  2 :    25 rows  (rows    50..   74)
+    rank  3 :    25 rows  (rows    75..   99)
+    rank  4 :    25 rows  (rows   100..  124)
+    rank  5 :    25 rows  (rows   125..  149)
+    rank  6 :    25 rows  (rows   150..  174)
+    rank  7 :    25 rows  (rows   175..  199)
+
+Exit code: 0
+200      8        0.00110697746276855 7.686840    
+
+--- N = 400: генерация входных данных ---
+[GenerateInput] Создан Input.txt для N=400
+Запуск: N=400, P=1
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 400 x 400
+  Processes     : 1
+  Elapsed time  : 0.068071 sec
+  Memory (A+B+C): 3.662109 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   400 rows  (rows     0..  399)
+
+Exit code: 0
+400      1        0.0680711269378662 1.000000    
+Запуск: N=400, P=2
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 400 x 400
+  Processes     : 2
+  Elapsed time  : 0.033836 sec
+  Memory (A+B+C): 3.662109 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   200 rows  (rows     0..  199)
+    rank  1 :   200 rows  (rows   200..  399)
+
+Exit code: 0
+400      2        0.0338361263275146 2.011788    
+Запуск: N=400, P=4
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 400 x 400
+  Processes     : 4
+  Elapsed time  : 0.017067 sec
+  Memory (A+B+C): 3.662109 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   100 rows  (rows     0..   99)
+    rank  1 :   100 rows  (rows   100..  199)
+    rank  2 :   100 rows  (rows   200..  299)
+    rank  3 :   100 rows  (rows   300..  399)
+
+Exit code: 0
+400      4        0.0170669555664062 3.988475    
+Запуск: N=400, P=8
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 400 x 400
+  Processes     : 8
+  Elapsed time  : 0.008580 sec
+  Memory (A+B+C): 3.662109 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :    50 rows  (rows     0..   49)
+    rank  1 :    50 rows  (rows    50..   99)
+    rank  2 :    50 rows  (rows   100..  149)
+    rank  3 :    50 rows  (rows   150..  199)
+    rank  4 :    50 rows  (rows   200..  249)
+    rank  5 :    50 rows  (rows   250..  299)
+    rank  6 :    50 rows  (rows   300..  349)
+    rank  7 :    50 rows  (rows   350..  399)
+
+Exit code: 0
+400      8        0.00857996940612793 7.933726    
+
+--- N = 800: генерация входных данных ---
+[GenerateInput] Создан Input.txt для N=800
+Запуск: N=800, P=1
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 800 x 800
+  Processes     : 1
+  Elapsed time  : 0.542346 sec
+  Memory (A+B+C): 14.648438 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   800 rows  (rows     0..  799)
+
+Exit code: 0
+800      1        0.542346000671387  1.000000    
+Запуск: N=800, P=2
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 800 x 800
+  Processes     : 2
+  Elapsed time  : 0.270880 sec
+  Memory (A+B+C): 14.648438 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   400 rows  (rows     0..  399)
+    rank  1 :   400 rows  (rows   400..  799)
+
+Exit code: 0
+800      2        0.270879983901978  2.002163    
+Запуск: N=800, P=4
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 800 x 800
+  Processes     : 4
+  Elapsed time  : 0.158541 sec
+  Memory (A+B+C): 14.648438 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   200 rows  (rows     0..  199)
+    rank  1 :   200 rows  (rows   200..  399)
+    rank  2 :   200 rows  (rows   400..  599)
+    rank  3 :   200 rows  (rows   600..  799)
+
+Exit code: 0
+800      4        0.158540964126587  3.420857    
+Запуск: N=800, P=8
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 800 x 800
+  Processes     : 8
+  Elapsed time  : 0.113699 sec
+  Memory (A+B+C): 14.648438 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   100 rows  (rows     0..   99)
+    rank  1 :   100 rows  (rows   100..  199)
+    rank  2 :   100 rows  (rows   200..  299)
+    rank  3 :   100 rows  (rows   300..  399)
+    rank  4 :   100 rows  (rows   400..  499)
+    rank  5 :   100 rows  (rows   500..  599)
+    rank  6 :   100 rows  (rows   600..  699)
+    rank  7 :   100 rows  (rows   700..  799)
+
+Exit code: 0
+800      8        0.113698959350586  4.770017    
+
+--- N = 1200: генерация входных данных ---
+[GenerateInput] Создан Input.txt для N=1200
+Запуск: N=1200, P=1
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 1200 x 1200
+  Processes     : 1
+  Elapsed time  : 1.887054 sec
+  Memory (A+B+C): 32.958984 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :  1200 rows  (rows     0.. 1199)
+
+Exit code: 0
+1200     1        1.88705396652222   1.000000    
+Запуск: N=1200, P=2
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 1200 x 1200
+  Processes     : 2
+  Elapsed time  : 0.951060 sec
+  Memory (A+B+C): 32.958984 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   600 rows  (rows     0..  599)
+    rank  1 :   600 rows  (rows   600.. 1199)
+
+Exit code: 0
+1200     2        0.951059818267822  1.984159    
+Запуск: N=1200, P=4
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 1200 x 1200
+  Processes     : 4
+  Elapsed time  : 0.684467 sec
+  Memory (A+B+C): 32.958984 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   300 rows  (rows     0..  299)
+    rank  1 :   300 rows  (rows   300..  599)
+    rank  2 :   300 rows  (rows   600..  899)
+    rank  3 :   300 rows  (rows   900.. 1199)
+
+Exit code: 0
+1200     4        0.684467077255249  2.756968    
+Запуск: N=1200, P=8
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 1200 x 1200
+  Processes     : 8
+  Elapsed time  : 0.396950 sec
+  Memory (A+B+C): 32.958984 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   150 rows  (rows     0..  149)
+    rank  1 :   150 rows  (rows   150..  299)
+    rank  2 :   150 rows  (rows   300..  449)
+    rank  3 :   150 rows  (rows   450..  599)
+    rank  4 :   150 rows  (rows   600..  749)
+    rank  5 :   150 rows  (rows   750..  899)
+    rank  6 :   150 rows  (rows   900.. 1049)
+    rank  7 :   150 rows  (rows  1050.. 1199)
+
+Exit code: 0
+1200     8        0.396950006484985  4.753883    
+
+--- N = 1600: генерация входных данных ---
+[GenerateInput] Создан Input.txt для N=1600
+Запуск: N=1600, P=1
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 1600 x 1600
+  Processes     : 1
+  Elapsed time  : 4.757402 sec
+  Memory (A+B+C): 58.593750 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :  1600 rows  (rows     0.. 1599)
+
+Exit code: 0
+1600     1        4.75740194320679   1.000000    
+Запуск: N=1600, P=2
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 1600 x 1600
+  Processes     : 2
+  Elapsed time  : 2.500826 sec
+  Memory (A+B+C): 58.593750 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   800 rows  (rows     0..  799)
+    rank  1 :   800 rows  (rows   800.. 1599)
+
+Exit code: 0
+1600     2        2.50082588195801   1.902332    
+Запуск: N=1600, P=4
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 1600 x 1600
+  Processes     : 4
+  Elapsed time  : 1.312549 sec
+  Memory (A+B+C): 58.593750 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   400 rows  (rows     0..  399)
+    rank  1 :   400 rows  (rows   400..  799)
+    rank  2 :   400 rows  (rows   800.. 1199)
+    rank  3 :   400 rows  (rows  1200.. 1599)
+
+Exit code: 0
+1600     4        1.31254911422729   3.624552    
+Запуск: N=1600, P=8
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 1600 x 1600
+  Processes     : 8
+  Elapsed time  : 0.944443 sec
+  Memory (A+B+C): 58.593750 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   200 rows  (rows     0..  199)
+    rank  1 :   200 rows  (rows   200..  399)
+    rank  2 :   200 rows  (rows   400..  599)
+    rank  3 :   200 rows  (rows   600..  799)
+    rank  4 :   200 rows  (rows   800..  999)
+    rank  5 :   200 rows  (rows  1000.. 1199)
+    rank  6 :   200 rows  (rows  1200.. 1399)
+    rank  7 :   200 rows  (rows  1400.. 1599)
+
+Exit code: 0
+1600     8        0.944442987442017  5.037257    
+
+--- N = 2000: генерация входных данных ---
+[GenerateInput] Создан Input.txt для N=2000
+Запуск: N=2000, P=1
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 2000 x 2000
+  Processes     : 1
+  Elapsed time  : 9.128705 sec
+  Memory (A+B+C): 91.552734 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :  2000 rows  (rows     0.. 1999)
+
+Exit code: 0
+2000     1        9.12870502471924   1.000000    
+Запуск: N=2000, P=2
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 2000 x 2000
+  Processes     : 2
+  Elapsed time  : 4.678222 sec
+  Memory (A+B+C): 91.552734 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :  1000 rows  (rows     0..  999)
+    rank  1 :  1000 rows  (rows  1000.. 1999)
+
+Exit code: 0
+2000     2        4.67822194099426   1.951319    
+Запуск: N=2000, P=4
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 2000 x 2000
+  Processes     : 4
+  Elapsed time  : 2.581494 sec
+  Memory (A+B+C): 91.552734 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   500 rows  (rows     0..  499)
+    rank  1 :   500 rows  (rows   500..  999)
+    rank  2 :   500 rows  (rows  1000.. 1499)
+    rank  3 :   500 rows  (rows  1500.. 1999)
+
+Exit code: 0
+2000     4        2.58149385452271   3.536210    
+Запуск: N=2000, P=8
+========================================
+  MPI Matrix Multiplication — Complete
+========================================
+  Matrix size   : 2000 x 2000
+  Processes     : 8
+  Elapsed time  : 1.842317 sec
+  Memory (A+B+C): 91.552734 MB
+  Output file   : Output.txt
+========================================
+
+  Row distribution across processes:
+    rank  0 :   250 rows  (rows     0..  249)
+    rank  1 :   250 rows  (rows   250..  499)
+    rank  2 :   250 rows  (rows   500..  749)
+    rank  3 :   250 rows  (rows   750..  999)
+    rank  4 :   250 rows  (rows  1000.. 1249)
+    rank  5 :   250 rows  (rows  1250.. 1499)
+    rank  6 :   250 rows  (rows  1500.. 1749)
+    rank  7 :   250 rows  (rows  1750.. 1999)
+
+Exit code: 0
+2000     8        1.84231686592102   4.955014    
+
+=== Верификация (N=2000, P=8) ===
+Размер матрицы: 2000x2000
+Максимальная разница: 3.13e-12
+✅ Верификация пройдена
+
+============================================
+  Все эксперименты завершены.
+  End: Thu Dec  3 11:38:40 +04 2026
+============================================
