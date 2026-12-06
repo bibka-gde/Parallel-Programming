@@ -52,7 +52,7 @@ lab3/
 ├── results
 │ ├── results.csv
 │ └── out.txt
-├── plots/ (4 графика)
+├── plots
 │ ├── time_vs_N.png
 │ ├── speedup_vs_P.png
 │ ├── efficiency_vs_P.png
