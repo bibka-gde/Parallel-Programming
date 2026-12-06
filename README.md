@@ -49,7 +49,13 @@ lab3/
 ├── Verify.py
 ├── run_benchmark_srun
 ├── make_plots.py
-├── results/ (out.txt, results.csv)
+├── results
+│ ├── results.csv
+│ └── out.txt
 ├── plots/ (4 графика)
+│ ├── time_vs_N.png
+│ ├── speedup_vs_P.png
+│ ├── efficiency_vs_P.png
+│ └── gflops_vs_P.png
 └── README.md
 ```
