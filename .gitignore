@@ -50,8 +50,3 @@ desktop.ini
 *.sln.docstates
 *.sdf
 *.opensdf
-
-# --- lab3: MPI matrix multiplication ---
-Input*.txt
-Output*.txt
-*.out
