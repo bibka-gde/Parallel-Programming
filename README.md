@@ -79,5 +79,5 @@ lab5/
     ├── mandelbrotSerial.cpp
     ├── mandelbrotThread.cpp
     ├── README.md
-    └── REPORT_TEMPLATE.md
+    └── generate_graphs.py
 ```
