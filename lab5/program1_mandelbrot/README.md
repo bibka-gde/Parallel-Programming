@@ -48,15 +48,12 @@ CS149 Assignment 1 --- Parallel Mandelbrot Generation Using Threads**.
 
 Ускорение рассчитывается по формуле:
 
-\[ S(N) = `\frac{T_{\mathrm{serial}}}{T_{\mathrm{parallel}}(N)}`{=tex},
-\]
+S(N) = T_serial / T_parallel(N)
 
 где:
 
--   (T\_{`\mathrm{serial}`{=tex}}) --- время последовательного
-    вычисления;
--   (T\_{`\mathrm{parallel}`{=tex}}(N)) --- время параллельного
-    вычисления с (N) потоками.
+- T_serial --- время последовательного вычисления;
+- T_parallel(N) --- время параллельного вычисления с N потоками..
 
 Чем выше ускорение, тем эффективнее параллельное выполнение.
 
