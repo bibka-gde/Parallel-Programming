@@ -59,3 +59,25 @@ lab3/
 │ └── gflops_vs_P.png
 └── README.md
 ```
+
+```
+lab5/
+└── program1_mandelbrot/
+    ├── Program1_Mandelbrot/
+    │   ├── mandelbrot-view1-serial.ppm
+    │   ├── mandelbrot-view2-serial.ppm
+    │   ├── Program1_Mandelbrot.vcxproj.filters
+    │   └── results.csv
+    ├── 01_execution_time.png
+    ├── 02_speedup.png
+    ├── 03_problem_size.png
+    ├── Program1_Mandelbrot.sln
+    ├── Program1_Mandelbrot.slnx
+    ├── Program1_Mandelbrot.vcxproj
+    ├── main.cpp
+    ├── mandelbrot.h
+    ├── mandelbrotSerial.cpp
+    ├── mandelbrotThread.cpp
+    ├── README.md
+    └── REPORT_TEMPLATE.md
+```
