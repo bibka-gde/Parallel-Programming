@@ -5,11 +5,11 @@
 
 | ЛР | Тема | Дедлайн | Папка | Статус |
 |:--:|------|:-------:|:-----:|--------|
-| 1 | Последовательное умножение матриц | 05.10.2026 | `lab01/` | принята |
-| 2 | OpenMP | 15.10.2026 | `lab02/` | принята |
-| 3 | MPI | 10.11.2026 | `lab03/` | Не начата |
-| 4 | CUDA | 02.12.2026 | `lab04/` | Не начата |
-| 5 | Stanford CS149 assignment 1 | 15.12.2026 | `lab05/` | Не начата |
+| 1 | Последовательное умножение матриц | 05.10.2026 | `lab1/` | принята |
+| 2 | OpenMP | 15.10.2026 | `lab2/` | принята |
+| 3 | MPI | 10.11.2026 | `lab3/` | оценивается |
+| 4 | CUDA | 02.12.2026 | `lab4/` | Не начата |
+| 5 | Stanford CS149 assignment 1 | 15.12.2026 | `lab5/` | Не начата |
 
 ## Структура репозитория
 ```
@@ -40,4 +40,22 @@ lab2/
 ├── Output.txt
 ├── README.md
 └── ️ lab2.slnx
+```
+
+```
+lab3/
+├── MatrixMult_MPI.cpp
+├── GenerateInput.cpp
+├── Verify.py
+├── run_benchmark_srun
+├── make_plots.py
+├── results
+│ ├── results.csv
+│ └── out.txt
+├── plots
+│ ├── time_vs_N.png
+│ ├── speedup_vs_P.png
+│ ├── efficiency_vs_P.png
+│ └── gflops_vs_P.png
+└── README.md
 ```
