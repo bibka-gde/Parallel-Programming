@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="GenerateInput.vcxproj" Id="5d63b46c-2f8c-4d9c-93a2-66bb7e4b2d21" />
+  <Project Path="MatrixMult_CUDA.vcxproj" Id="7a86c9b1-7f0d-4f47-af5b-1c95e7f41a10" />
+</Solution>
