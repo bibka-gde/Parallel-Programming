@@ -8,7 +8,7 @@
 | 1 | Последовательное умножение матриц | 05.10.2026 | `lab1/` | принята |
 | 2 | OpenMP | 15.10.2026 | `lab2/` | принята |
 | 3 | MPI | 10.11.2026 | `lab3/` | принята |
-| 4 | CUDA | 02.12.2026 | `lab4/` | Не начата |
+| 4 | CUDA | 02.12.2026 | `lab4/` | на проверке |
 | 5 | Stanford CS149 assignment 1 | 15.12.2026 | `lab5/` | на проверке |
 
 ## Структура репозитория
@@ -58,6 +58,26 @@ lab3/
 │ ├── efficiency_vs_P.png
 │ └── gflops_vs_P.png
 └── README.md
+```
+
+```
+lab4/
+├── GenerateInput.cpp
+├── GenerateInput.vcxproj
+├── Lab4CUDA.sln
+├── Lab4CUDA.slnx
+├── MatrixMult_CUDA.cu
+├── MatrixMult_CUDA.vcxproj
+├── Verify.py
+├── plot_results.py
+├── run_experiments.ps1
+├── README.md
+├── results/
+│   └── results.csv
+└── plots/
+    ├── time_vs_N.png
+    ├── speedup_vs_N.png
+    └── gflops_vs_N.png
 ```
 
 ```
